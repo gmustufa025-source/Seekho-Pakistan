@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seekho Pakistan 🇵🇰 - Apna Pakistan Seekho</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>🇵🇰 SEEKHO PAKISTAN</h1>
+<p>Apna Mulk, Apni Pehchan, Apna Fakhar!</p>
+</header>
+
+<div class="hero">
+<h2>Apna <span>Pakistan</span><br>Seekho, Fakhar Karo!</h2>
+<p>Itihas, Jagah, Log, Culture - Sab Kuch Ek Jagah!</p>
+<div class="stats">
+<div><b id="learnedCount">0</b><br>Seekha</div>
+<div><b>🇵🇰 4</b><br>Subay</div>
+<div><b id="quizScore">0</b><br>Quiz Score</div>
+</div>
+</div>
+
+<div class="container">
+
+<!-- AAJ KA FACT -->
+<div class="card highlight">
+<h3>⭐ Aaj Ka Pakistan Fact</h3>
+<p id="todayUrdu" style="font-size:22px;font-weight:800">Pakistan 14 August 1947 ko azaad hua.</p>
+<p id="todayEng" style="font-size:17px;color:#00f5d4">Pakistan got independence on 14 August 1947.</p>
+<button class="btn btn-yellow" onclick="speakText(document.getElementById('todayEng').innerText)">🔊 Bol Ke Suno</button>
+<button class="btn btn-pink" onclick="nextFact()">⏭️ Agla Fact</button>
+</div>
+
+<!-- PROVINCES -->
+<div class="card">
+<h3>🗺️ Suba Select Karo</h3>
+<div class="cat-btns">
+<button onclick="showCategory('punjab')" class="cat active" id="btn-punjab">🌾 Punjab</button>
+<button onclick="showCategory('sindh')" class="cat" id="btn-sindh">🌊 Sindh</button>
+<button onclick="showCategory('kpk')" class="cat" id="btn-kpk">🏔️ KPK</button>
+<button onclick="showCategory('balochistan')" class="cat" id="btn-balochistan">🏜️ Balochistan</button>
+</div>
+<div id="provinceList"></div>
+</div>
+
+<!-- FAMOUS PLACES -->
+<div class="card">
+<h3>📍 Mashhoor Jagah</h3>
+<div class="word-box">
+<h2 id="placeName">Badshahi Masjid</h2>
+<p id="placeCity">Lahore, Punjab</p>
+<p id="placeDesc">Mughal Badshah Aurangzeb ne 1673 me banwai, Pakistan ki sab se bari masjidon me se ek hai.</p>
+<button class="btn btn-yellow" onclick="speakText(document.getElementById('placeName').innerText)">🔊 Naam Suno</button>
+<button class="btn btn-pink" onclick="nextPlace()">⏭️ Agli Jagah</button>
+</div>
+</div>
+
+<!-- LEADERS -->
+<div class="card">
+<h3>👑 Azeem Log</h3>
+<div id="leaderList"></div>
+</div>
+
+<!-- QUIZ -->
+<div class="card">
+<h3>🧠 Pakistan Quiz - Khud Ko Test Karo</h3>
+<p id="quizQ">Pakistan ka qaumi janwar konsa hai?</p>
+<div id="quizOptions"></div>
+<h3 id="quizResult"></h3>
+<button class="btn btn-yellow" onclick="nextQuiz()" style="width:100%">Agla Sawal ➡️</button>
+</div>
+
+<!-- TRANSLATOR -->
+<div class="card">
+<h3>✍️ Urdu Jumla Likho - English Seekho</h3>
+<p>Pakistan ke bare me koi jumla likho, English aa jayegi!</p>
+<input type="text" id="myUrdu" placeholder="Jaise: mujhe pakistan se pyaar hai...">
+<button class="btn btn-pink" onclick="translateMy()" style="width:100%">Translate Karo</button>
+<h3 id="myResult" style="text-align:center;margin-top:12px;color:#00f5d4"></h3>
+</div>
+
+</div>
+
+<footer>Made with ❤️ in Pakistan | Seekho Pakistan © 2026 | Pakistan Zindabad!</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
